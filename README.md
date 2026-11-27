@@ -2,7 +2,8 @@
 
 <!-- badges: start -->
 [![CRAN status](https://img.shields.io/cran/v/BvCh)](https://cran.r-project.org/package=BvCh)
-[![CRAN downloads](https://cranlogs.r-pkg.org/badges/BvCh)](https://cran.r-project.org/package=BvCh)
+[![CRAN downloads_Month](https://cranlogs.r-pkg.org/badges/BvCh)](https://cran.r-project.org/package=BvCh)
+[![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/BvCh)](https://cran.r-project.org/package=BvCh)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <!-- badges: end -->
 
